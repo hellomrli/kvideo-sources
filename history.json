@@ -11625,7 +11625,7 @@
       },
       {
         "api": "http://ffzy1.tv/api.php/provide/vod",
-        "ok": false
+        "ok": true
       },
       {
         "api": "https://collect.wolongzyw.com/api.php/provide/vod",
@@ -11865,7 +11865,7 @@
       },
       {
         "api": "https://hsckzy.xyz/api.php/provide/vod",
-        "ok": false
+        "ok": true
       },
       {
         "api": "https://apidanaizi.com/api.php/provide/vod",

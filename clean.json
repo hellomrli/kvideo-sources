@@ -9,12 +9,14 @@
     "mirrors": [
       "feifanapi",
       "feifancj",
-      "feifancj2"
+      "feifancj2",
+      "feifan1"
     ],
     "mirrorUrls": [
       "https://api.ffzyapi.com/api.php/provide/vod",
       "http://cj.ffzyapi.com/api.php/provide/vod",
-      "https://cj.ffzyapi.com/api.php/provide/vod"
+      "https://cj.ffzyapi.com/api.php/provide/vod",
+      "http://ffzy1.tv/api.php/provide/vod"
     ]
   },
   {
@@ -365,7 +367,13 @@
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 5
+    "priority": 5,
+    "mirrors": [
+      "hsck2"
+    ],
+    "mirrorUrls": [
+      "https://hsckzy.xyz/api.php/provide/vod"
+    ]
   },
   {
     "id": "gdlsp",
@@ -426,23 +434,5 @@
     "mirrorUrls": [
       "https://api.xinlangapi.com/xinlangapi.php/provide/vod"
     ]
-  },
-  {
-    "id": "feifan1",
-    "name": "非凡线路1",
-    "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
-  },
-  {
-    "id": "hsck2",
-    "name": "黄色仓库",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   }
 ]
