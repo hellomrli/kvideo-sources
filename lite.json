@@ -198,6 +198,20 @@
     ]
   },
   {
+    "id": "xinlang",
+    "name": "新浪资源",
+    "baseUrl": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5,
+    "mirrors": [
+      "xinlang2"
+    ],
+    "mirrorUrls": [
+      "https://api.xinlangapi.com/xinlangapi.php/provide/vod"
+    ]
+  },
+  {
     "id": "haihua",
     "name": "海豚资源",
     "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
@@ -248,19 +262,5 @@
     "group": "normal",
     "enabled": true,
     "priority": 10
-  },
-  {
-    "id": "xinlang",
-    "name": "新浪资源",
-    "baseUrl": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 10,
-    "mirrors": [
-      "xinlang2"
-    ],
-    "mirrorUrls": [
-      "https://api.xinlangapi.com/xinlangapi.php/provide/vod"
-    ]
   }
 ]
