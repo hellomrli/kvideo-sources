@@ -289,13 +289,7 @@
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "zuidame"
-    ],
-    "mirrorUrls": [
-      "http://zuidazy.me/api.php/provide/vod"
-    ]
+    "priority": 5
   },
   {
     "id": "baofeng",
@@ -350,6 +344,14 @@
     "mirrorUrls": [
       "https://jinyingzy.com/api.php/provide/vod"
     ]
+  },
+  {
+    "id": "zuidame",
+    "name": "最大点播",
+    "baseUrl": "http://zuidazy.me/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
   },
   {
     "id": "lsb",
@@ -419,8 +421,7 @@
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+    "priority": 10
   },
   {
     "id": "hsck2",
@@ -428,7 +429,7 @@
     "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   },
   {
@@ -437,7 +438,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 103,
+    "priority": 104,
     "_comment": "超时/宕机"
   },
   {
@@ -446,7 +447,7 @@
     "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 125,
+    "priority": 126,
     "_comment": "搜索无结果"
   },
   {
