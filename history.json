@@ -11761,7 +11761,7 @@
       },
       {
         "api": "https://hsckzy.vip/api.php/provide/vod",
-        "ok": true
+        "ok": false
       },
       {
         "api": "https://yutuzy10.com/api.php/provide/vod",
@@ -11865,7 +11865,7 @@
       },
       {
         "api": "https://hsckzy.xyz/api.php/provide/vod",
-        "ok": false
+        "ok": true
       },
       {
         "api": "https://apidanaizi.com/api.php/provide/vod",

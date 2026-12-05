@@ -289,7 +289,13 @@
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5
+    "priority": 5,
+    "mirrors": [
+      "zuidame"
+    ],
+    "mirrorUrls": [
+      "http://zuidazy.me/api.php/provide/vod"
+    ]
   },
   {
     "id": "baofeng",
@@ -344,14 +350,6 @@
     "mirrorUrls": [
       "https://jinyingzy.com/api.php/provide/vod"
     ]
-  },
-  {
-    "id": "zuidame",
-    "name": "最大点播",
-    "baseUrl": "http://zuidazy.me/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
   },
   {
     "id": "lsb",
@@ -416,17 +414,17 @@
     "priority": 10
   },
   {
-    "id": "hsck",
+    "id": "hsck2",
     "name": "黄色仓库",
-    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
+    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
     "priority": 10
   },
   {
-    "id": "hsck2",
+    "id": "hsck",
     "name": "黄色仓库",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
+    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
     "priority": 102,
