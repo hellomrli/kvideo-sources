@@ -9,14 +9,26 @@
     "mirrors": [
       "feifanapi",
       "feifancj",
-      "feifancj2",
-      "feifan1"
+      "feifancj2"
     ],
     "mirrorUrls": [
       "https://api.ffzyapi.com/api.php/provide/vod",
       "http://cj.ffzyapi.com/api.php/provide/vod",
-      "https://cj.ffzyapi.com/api.php/provide/vod",
-      "http://ffzy1.tv/api.php/provide/vod"
+      "https://cj.ffzyapi.com/api.php/provide/vod"
+    ]
+  },
+  {
+    "id": "baofeng",
+    "name": "暴风资源",
+    "baseUrl": "https://bfzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1,
+    "mirrors": [
+      "baofeng2"
+    ],
+    "mirrorUrls": [
+      "https://app.bfzyapi.com/api.php/provide/vod"
     ]
   },
   {
@@ -104,28 +116,28 @@
     ]
   },
   {
+    "id": "lezi",
+    "name": "乐子资源",
+    "baseUrl": "https://cj.lziapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1,
+    "mirrors": [
+      "lezi2",
+      "liangzi"
+    ],
+    "mirrorUrls": [
+      "http://cj.lziapi.com/api.php/provide/vod",
+      "https://cj.lzcaiji.com/api.php/provide/vod"
+    ]
+  },
+  {
     "id": "yilingba2",
     "name": "1080JSON",
     "baseUrl": "https://api.1080zyku.com/inc/apijson.php",
     "group": "normal",
     "enabled": true,
     "priority": 1
-  },
-  {
-    "id": "lezi2",
-    "name": "乐子HTTP",
-    "baseUrl": "http://cj.lziapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1,
-    "mirrors": [
-      "lezi",
-      "liangzi"
-    ],
-    "mirrorUrls": [
-      "https://cj.lziapi.com/api.php/provide/vod",
-      "https://cj.lzcaiji.com/api.php/provide/vod"
-    ]
   },
   {
     "id": "uku88",
@@ -145,6 +157,14 @@
     "id": "subo",
     "name": "速博资源",
     "baseUrl": "https://subocaiji.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "iqiyi",
+    "name": "爱奇艺",
+    "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 1
@@ -177,20 +197,6 @@
     ],
     "mirrorUrls": [
       "http://zuidazy.me/api.php/provide/vod"
-    ]
-  },
-  {
-    "id": "baofeng",
-    "name": "暴风资源",
-    "baseUrl": "https://bfzyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "baofeng2"
-    ],
-    "mirrorUrls": [
-      "https://app.bfzyapi.com/api.php/provide/vod"
     ]
   },
   {
@@ -234,14 +240,6 @@
     ]
   },
   {
-    "id": "iqiyi",
-    "name": "爱奇艺",
-    "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "guangsu",
     "name": "光速资源",
     "baseUrl": "https://api.guangsuapi.com/api.php/provide/vod",
@@ -262,5 +260,14 @@
     "group": "normal",
     "enabled": true,
     "priority": 10
+  },
+  {
+    "id": "feifan1",
+    "name": "非凡线路1",
+    "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 101,
+    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   }
 ]
