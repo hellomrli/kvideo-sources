@@ -191,13 +191,7 @@
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "zuidame"
-    ],
-    "mirrorUrls": [
-      "http://zuidazy.me/api.php/provide/vod"
-    ]
+    "priority": 5
   },
   {
     "id": "wujin",
@@ -231,13 +225,23 @@
     "baseUrl": "https://jyzyapi.com/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "jinying"
-    ],
-    "mirrorUrls": [
-      "https://jinyingzy.com/api.php/provide/vod"
-    ]
+    "priority": 5
+  },
+  {
+    "id": "zuidame",
+    "name": "最大点播",
+    "baseUrl": "http://zuidazy.me/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "jinying",
+    "name": "金鹰点播",
+    "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
   },
   {
     "id": "guangsu",
@@ -267,7 +271,7 @@
     "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   }
 ]

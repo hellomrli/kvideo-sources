@@ -309,13 +309,7 @@
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "zuidame"
-    ],
-    "mirrorUrls": [
-      "http://zuidazy.me/api.php/provide/vod"
-    ]
+    "priority": 5
   },
   {
     "id": "wujin",
@@ -349,29 +343,23 @@
     "baseUrl": "https://jyzyapi.com/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "jinying"
-    ],
-    "mirrorUrls": [
-      "https://jinyingzy.com/api.php/provide/vod"
-    ]
+    "priority": 5
   },
   {
-    "id": "lsb",
-    "name": "lsb",
-    "baseUrl": "https://apilsbzy1.com/api.php/provide/vod",
-    "group": "premium",
+    "id": "zuidame",
+    "name": "最大点播",
+    "baseUrl": "http://zuidazy.me/api.php/provide/vod",
+    "group": "normal",
     "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "yutu",
-      "yutu2"
-    ],
-    "mirrorUrls": [
-      "https://yutuzy10.com/api.php/provide/vod",
-      "https://apiyutu.com/api.php/provide/vod"
-    ]
+    "priority": 5
+  },
+  {
+    "id": "jinying",
+    "name": "金鹰点播",
+    "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
   },
   {
     "id": "gdlsp",
@@ -412,18 +400,48 @@
     "priority": 10
   },
   {
+    "id": "hsck2",
+    "name": "黄色仓库",
+    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "id": "lsb",
+    "name": "lsb",
+    "baseUrl": "https://apilsbzy1.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 101,
+    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+  },
+  {
     "id": "hsck",
     "name": "黄色仓库",
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 10,
-    "mirrors": [
-      "hsck2"
-    ],
-    "mirrorUrls": [
-      "https://hsckzy.xyz/api.php/provide/vod"
-    ]
+    "priority": 101,
+    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+  },
+  {
+    "id": "yutu",
+    "name": "玉兔",
+    "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 101,
+    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+  },
+  {
+    "id": "yutu2",
+    "name": "玉兔资源",
+    "baseUrl": "https://apiyutu.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 101,
+    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   },
   {
     "id": "feifan1",
@@ -431,7 +449,7 @@
     "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   }
 ]
