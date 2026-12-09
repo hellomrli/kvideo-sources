@@ -9,12 +9,14 @@
     "mirrors": [
       "feifanapi",
       "feifancj",
-      "feifancj2"
+      "feifancj2",
+      "feifan1"
     ],
     "mirrorUrls": [
       "https://api.ffzyapi.com/api.php/provide/vod",
       "http://cj.ffzyapi.com/api.php/provide/vod",
-      "https://cj.ffzyapi.com/api.php/provide/vod"
+      "https://cj.ffzyapi.com/api.php/provide/vod",
+      "http://ffzy1.tv/api.php/provide/vod"
     ]
   },
   {
@@ -362,6 +364,22 @@
     "priority": 5
   },
   {
+    "id": "lsb",
+    "name": "lsb",
+    "baseUrl": "https://apilsbzy1.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5,
+    "mirrors": [
+      "yutu",
+      "yutu2"
+    ],
+    "mirrorUrls": [
+      "https://yutuzy10.com/api.php/provide/vod",
+      "https://apiyutu.com/api.php/provide/vod"
+    ]
+  },
+  {
     "id": "gdlsp",
     "name": "香奶儿资源站",
     "baseUrl": "https://www.gdlsp.com/api/json.php",
@@ -408,46 +426,10 @@
     "priority": 10
   },
   {
-    "id": "lsb",
-    "name": "lsb",
-    "baseUrl": "https://apilsbzy1.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
-  },
-  {
     "id": "hsck",
     "name": "黄色仓库",
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
-    "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
-  },
-  {
-    "id": "yutu",
-    "name": "玉兔",
-    "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
-  },
-  {
-    "id": "yutu2",
-    "name": "玉兔资源",
-    "baseUrl": "https://apiyutu.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 101,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
-  },
-  {
-    "id": "feifan1",
-    "name": "非凡线路1",
-    "baseUrl": "http://ffzy1.tv/api.php/provide/vod",
-    "group": "normal",
     "enabled": true,
     "priority": 102,
     "_comment": "超时/宕机 (近期仍有成功,保留观察)"
@@ -458,7 +440,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 106,
+    "priority": 107,
     "_comment": "超时/宕机"
   },
   {
@@ -467,7 +449,7 @@
     "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 128,
+    "priority": 129,
     "_comment": "搜索无结果"
   },
   {
