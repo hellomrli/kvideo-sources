@@ -311,7 +311,13 @@
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 5
+    "priority": 5,
+    "mirrors": [
+      "zuidame"
+    ],
+    "mirrorUrls": [
+      "http://zuidazy.me/api.php/provide/vod"
+    ]
   },
   {
     "id": "wujin",
@@ -343,14 +349,6 @@
     "id": "jiangyu",
     "name": "鲸鱼资源",
     "baseUrl": "https://jyzyapi.com/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "zuidame",
-    "name": "最大点播",
-    "baseUrl": "http://zuidazy.me/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 5
@@ -418,21 +416,18 @@
     "priority": 10
   },
   {
-    "id": "hsck2",
-    "name": "黄色仓库",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 10
-  },
-  {
     "id": "hsck",
     "name": "黄色仓库",
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
-    "priority": 102,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+    "priority": 10,
+    "mirrors": [
+      "hsck2"
+    ],
+    "mirrorUrls": [
+      "https://hsckzy.xyz/api.php/provide/vod"
+    ]
   },
   {
     "id": "souav",
@@ -440,17 +435,8 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 107,
+    "priority": 108,
     "_comment": "超时/宕机"
-  },
-  {
-    "id": "naixiang",
-    "name": "奶香香",
-    "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 129,
-    "_comment": "搜索无结果"
   },
   {
     "id": "wolong",
@@ -672,6 +658,15 @@
     "id": "aosika",
     "name": "奥斯卡资源",
     "baseUrl": "https://aosikazy.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 130,
+    "_comment": "搜索无结果"
+  },
+  {
+    "id": "naixiang",
+    "name": "奶香香",
+    "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
     "priority": 130,

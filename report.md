@@ -1,105 +1,105 @@
 # 🎬 KVideo 采集源巡检报告
 
-> **更新时间：** 2026-12-09 11:18 CST | **检测关键字：** 斗罗大陆 | **总源数：** 98 | **可用：** 62
+> **更新时间：** 2026-12-10 15:22 CST | **检测关键字：** 斗罗大陆 | **总源数：** 98 | **可用：** 63
 
 | 状态 | 名称 | 组 | 优先级 | 成功率 | 7天趋势 | 库存 | 镜像站 | 源站 | 备注 |
 | :--- | :--- | :---: | :---: | :---: | :--- | ---: | :--- | :--- | :--- |
-| ✅ | **非凡资源** (feifan) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99496 | feifanapi,feifancj,feifancj2,feifan1 | [ffzy5.tv](http://ffzy5.tv/api.php/provide/vod) | - |
-| ✅ | **暴风资源** (baofeng) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 174755 | baofeng2 | [bfzyapi.com](https://bfzyapi.com/api.php/provide/vod) | - |
-| ✅ | **极速资源** (jisu) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 118733 | - | [jszyapi.com](https://jszyapi.com/api.php/provide/vod) | - |
-| ✅ | **魔都资源** (modu) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 93104 | moduzy,modudongman | [www.mdzyapi.com](https://www.mdzyapi.com/api.php/provide/vod) | - |
-| ✅ | **360资源** (sanliuling) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 76756 | - | [360zy.com](https://360zy.com/api.php/provide/vod) | - |
-| ✅ | **电影天堂** (dytt) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 85518 | - | [caiji.dyttzyapi.com](http://caiji.dyttzyapi.com/api.php/provide/vod) | - |
-| ✅ | **如意资源** (ruyi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 91717 | - | [cj.rycjapi.com](https://cj.rycjapi.com/api.php/provide/vod) | - |
-| ✅ | **红牛资源** (hongniu) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 119809 | hongniu3 | [www.hongniuzy2.com](https://www.hongniuzy2.com/api.php/provide/vod) | - |
-| ✅ | **iKun资源** (ikun) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 67981 | - | [ikunzyapi.com](https://ikunzyapi.com/api.php/provide/vod) | - |
-| ✅ | **优酷资源** (youku) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 61821 | uku88 | [api.ukuapi.com](https://api.ukuapi.com/api.php/provide/vod) | - |
-| ✅ | **新浪资源** (xinlang) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 120433 | xinlang2 | [api.xinlangapi.com](http://api.xinlangapi.com/xinlangapi.php/provide/vod) | - |
-| ✅ | **乐子资源** (lezi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 167664 | lezi2,liangzi | [cj.lziapi.com](https://cj.lziapi.com/api.php/provide/vod) | - |
-| ✅ | **魔都影视** (moduzy) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 93104 | modu,modudongman | [www.moduzy.com](https://www.moduzy.com/api.php/provide/vod) | - |
-| ✅ | **非凡API** (feifanapi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99496 | feifan,feifancj,feifancj2,feifan1 | [api.ffzyapi.com](https://api.ffzyapi.com/api.php/provide/vod) | - |
-| ✅ | **非凡采集** (feifancj) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99496 | feifan,feifanapi,feifancj2,feifan1 | [cj.ffzyapi.com](http://cj.ffzyapi.com/api.php/provide/vod) | - |
-| ✅ | **非凡采集HTTPS** (feifancj2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99496 | feifan,feifanapi,feifancj,feifan1 | [cj.ffzyapi.com](https://cj.ffzyapi.com/api.php/provide/vod) | - |
-| ✅ | **暴风APP** (baofeng2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 174755 | baofeng | [app.bfzyapi.com](https://app.bfzyapi.com/api.php/provide/vod) | - |
-| ✅ | **新浪HTTPS** (xinlang2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 120433 | xinlang | [api.xinlangapi.com](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | - |
-| ✅ | **1080JSON** (yilingba2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 111487 | - | [api.1080zyku.com](https://api.1080zyku.com/inc/apijson.php) | - |
-| ✅ | **乐子HTTP** (lezi2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 167664 | lezi,liangzi | [cj.lziapi.com](http://cj.lziapi.com/api.php/provide/vod) | - |
-| ✅ | **U酷资源88** (uku88) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 61821 | youku | [api.ukuapi88.com](https://api.ukuapi88.com/api.php/provide/vod) | - |
-| ✅ | **速博资源** (subo) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 120324 | - | [subocaiji.com](https://subocaiji.com/api.php/provide/vod) | - |
-| ✅ | **魔都动漫** (modudongman) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 93104 | modu,moduzy | [caiji.moduapi.cc](https://caiji.moduapi.cc/api.php/provide/vod) | - |
-| ✅ | **红牛资源3** (hongniu3) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 119809 | hongniu | [www.hongniuzy3.com](https://www.hongniuzy3.com/api.php/provide/vod) | - |
-| ✅ | **乐播资源** (leba) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 342399 | - | [lbapi9.com](https://lbapi9.com/api.php/provide/vod) | - |
-| ✅ | **jkun** (jkun) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 136564 | - | [jkunzyapi.com](https://jkunzyapi.com/api.php/provide/vod) | - |
-| ✅ | **155** (155) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 195390 | - | [155api.com](https://155api.com/api.php/provide/vod) | - |
-| ✅ | **91麻豆** (madou) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 42153 | - | [91md.me](https://91md.me/api.php/provide/vod) | - |
-| ✅ | **森林资源** (senlin) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 267542 | senlin2 | [slapibf.com](https://slapibf.com/api.php/provide/vod) | - |
-| ✅ | **番号资源** (fanhao) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 240542 | - | [fhapi9.com](http://fhapi9.com/api.php/provide/vod) | - |
-| ✅ | **精品资源** (jingpin) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 71061 | - | [www.jingpinx.com](https://www.jingpinx.com/api.php/provide/vod) | - |
-| ✅ | **鲨鱼资源** (shayu) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 293966 | - | [shayuapi.com](https://shayuapi.com/api.php/provide/vod) | - |
-| ✅ | **小鸡资源** (xiaoji) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 86072 | - | [api.xiaojizy.live](https://api.xiaojizy.live/provide/vod) | - |
-| ✅ | **爱奇艺** (iqiyi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 72129 | - | [iqiyizyapi.com](https://iqiyizyapi.com/api.php/provide/vod) | - |
-| ✅ | **猫眼资源** (maoyan) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 34824 | - | [api.maoyanapi.top](https://api.maoyanapi.top/api.php/provide/vod) | - |
-| ✅ | **量子资源** (liangzi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 167664 | lezi,lezi2 | [cj.lzcaiji.com](https://cj.lzcaiji.com/api.php/provide/vod) | - |
-| ✅ | **360 资源** (360zy) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 76670 | - | [360zyzz.com](https://360zyzz.com/api.php/provide/vod) | - |
-| ✅ | **森林资源** (senlin2) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 267542 | senlin | [beiyong.slapibf.com](https://beiyong.slapibf.com/api.php/provide/vod) | - |
-| ✅ | **辣椒资源** (lajiao) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 235032 | - | [apilj.com](https://apilj.com/api.php/provide/vod) | - |
-| ✅ | **豆豆资源** (doudou) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 58651 | - | [api.douapi.cc](https://api.douapi.cc/api.php/provide/vod) | - |
-| ✅ | **滴滴资源** (didi) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 48024 | - | [api.ddapi.cc](https://api.ddapi.cc/api.php/provide/vod) | - |
-| ✅ | **黑料资源** (heiliao) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 105783 | - | [www.heiliaozyapi.com](https://www.heiliaozyapi.com/api.php/provide/vod) | - |
-| ✅ | **桃花资源** (taohua) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 156376 | - | [thzy1.me](https://thzy1.me/api.php/provide/vod) | - |
-| ✅ | **最大资源** (zuida) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126885 | - | [api.zuidapi.com](https://api.zuidapi.com/api.php/provide/vod) | - |
-| ✅ | **无尽资源** (wujin) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126934 | wujin2,wujincc,wujinnet | [api.wujinapi.com](https://api.wujinapi.com/api.php/provide/vod) | - |
-| ✅ | **海豚资源** (haihua) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 119492 | - | [hhzyapi.com](https://hhzyapi.com/api.php/provide/vod) | - |
-| ✅ | **鲸鱼资源** (jiangyu) | normal | 5 | 90.0% | `✅✅✅✅✅✅✅` | 120386 | - | [jyzyapi.com](https://jyzyapi.com/provide/vod) | - |
-| ✅ | **非凡线路1** (feifan1) | normal | 5 | 90.0% | `✅✅✅✅❌❌✅` | 99496 | feifan,feifanapi,feifancj,feifancj2 | [ffzy1.tv](http://ffzy1.tv/api.php/provide/vod) | - |
-| ✅ | **无尽ME** (wujin2) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126934 | wujin,wujincc,wujinnet | [api.wujinapi.me](https://api.wujinapi.me/api.php/provide/vod) | - |
-| ✅ | **无尽CC** (wujincc) | normal | 5 | 93.3% | `✅✅✅✅✅✅✅` | 126934 | wujin,wujin2,wujinnet | [api.wujinapi.cc](https://api.wujinapi.cc/api.php/provide/vod) | - |
-| ✅ | **无尽NET** (wujinnet) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126934 | wujin,wujin2,wujincc | [api.wujinapi.net](https://api.wujinapi.net/api.php/provide/vod) | - |
-| ✅ | **最大点播** (zuidame) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126893 | - | [zuidazy.me](http://zuidazy.me/api.php/provide/vod) | - |
-| ✅ | **金鹰点播** (jinying) | normal | 5 | 90.0% | `✅✅✅✅✅✅✅` | 120387 | - | [jinyingzy.com](https://jinyingzy.com/api.php/provide/vod) | - |
-| ✅ | **lsb** (lsb) | premium | 5 | 93.3% | `❌✅✅✅✅❌✅` | 230628 | yutu,yutu2 | [apilsbzy1.com](https://apilsbzy1.com/api.php/provide/vod) | - |
-| ✅ | **玉兔** (yutu) | premium | 5 | 93.3% | `❌✅✅✅✅❌✅` | 230628 | lsb,yutu2 | [yutuzy10.com](https://yutuzy10.com/api.php/provide/vod) | - |
-| ✅ | **香奶儿资源站** (gdlsp) | premium | 5 | 96.7% | `✅✅✅✅✅✅✅` | 24864 | - | [www.gdlsp.com](https://www.gdlsp.com/api/json.php) | - |
-| ✅ | **黄AV资源站** (pgxdy) | premium | 5 | 96.7% | `✅✅✅✅✅✅✅` | 24702 | - | [www.pgxdy.com](https://www.pgxdy.com/api/json.php) | - |
-| ✅ | **玉兔资源** (yutu2) | premium | 5 | 93.3% | `❌✅✅✅✅❌✅` | 230628 | lsb,yutu | [apiyutu.com](https://apiyutu.com/api.php/provide/vod) | - |
-| ✅ | **光速资源** (guangsu) | normal | 10 | 86.7% | `✅✅✅✅✅✅✅` | 120402 | guangsu2 | [api.guangsuapi.com](https://api.guangsuapi.com/api.php/provide/vod) | - |
-| ✅ | **虎牙资源** (huya) | normal | 10 | 86.7% | `✅✅✅✅✅✅✅` | 119326 | - | [www.huyaapi.com](https://www.huyaapi.com/api.php/provide/vod) | - |
-| ✅ | **光速HTTP** (guangsu2) | normal | 10 | 86.7% | `✅✅✅✅✅✅✅` | 120402 | guangsu | [api.guangsuapi.com](http://api.guangsuapi.com/api.php/provide/vod) | - |
-| ✅ | **黄色仓库** (hsck2) | premium | 10 | 86.7% | `✅✅❌✅✅✅✅` | 72058 | - | [hsckzy.xyz](https://hsckzy.xyz/api.php/provide/vod) | - |
-| ❌ | **黄色仓库** (hsck) | premium | 102 | 73.3% | `❌✅❌❌✅❌❌` | - | - | [hsckzy.vip](https://hsckzy.vip/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **souavZY** (souav) | premium | 107 | 76.7% | `❌❌❌❌❌❌❌` | - | - | [api.souavzyw.net](https://api.souavzyw.net/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **奶香香** (naixiang) | premium | 129 | 3.3% | `❌❌❌❌❌❌❌` | 185822 | - | [Naixxzy.com](https://Naixxzy.com/api.php/provide/vod) | 搜索无结果 |
+| ✅ | **非凡资源** (feifan) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99517 | feifanapi,feifancj,feifancj2,feifan1 | [ffzy5.tv](http://ffzy5.tv/api.php/provide/vod) | - |
+| ✅ | **暴风资源** (baofeng) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 174903 | baofeng2 | [bfzyapi.com](https://bfzyapi.com/api.php/provide/vod) | - |
+| ✅ | **极速资源** (jisu) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 118877 | - | [jszyapi.com](https://jszyapi.com/api.php/provide/vod) | - |
+| ✅ | **魔都资源** (modu) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 93171 | moduzy,modudongman | [www.mdzyapi.com](https://www.mdzyapi.com/api.php/provide/vod) | - |
+| ✅ | **360资源** (sanliuling) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 76831 | - | [360zy.com](https://360zy.com/api.php/provide/vod) | - |
+| ✅ | **电影天堂** (dytt) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 85532 | - | [caiji.dyttzyapi.com](http://caiji.dyttzyapi.com/api.php/provide/vod) | - |
+| ✅ | **如意资源** (ruyi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 91846 | - | [cj.rycjapi.com](https://cj.rycjapi.com/api.php/provide/vod) | - |
+| ✅ | **红牛资源** (hongniu) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 119952 | hongniu3 | [www.hongniuzy2.com](https://www.hongniuzy2.com/api.php/provide/vod) | - |
+| ✅ | **iKun资源** (ikun) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 68002 | - | [ikunzyapi.com](https://ikunzyapi.com/api.php/provide/vod) | - |
+| ✅ | **优酷资源** (youku) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 61898 | uku88 | [api.ukuapi.com](https://api.ukuapi.com/api.php/provide/vod) | - |
+| ✅ | **新浪资源** (xinlang) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 120577 | xinlang2 | [api.xinlangapi.com](http://api.xinlangapi.com/xinlangapi.php/provide/vod) | - |
+| ✅ | **乐子资源** (lezi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 167876 | lezi2,liangzi | [cj.lziapi.com](https://cj.lziapi.com/api.php/provide/vod) | - |
+| ✅ | **魔都影视** (moduzy) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 93171 | modu,modudongman | [www.moduzy.com](https://www.moduzy.com/api.php/provide/vod) | - |
+| ✅ | **非凡API** (feifanapi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99517 | feifan,feifancj,feifancj2,feifan1 | [api.ffzyapi.com](https://api.ffzyapi.com/api.php/provide/vod) | - |
+| ✅ | **非凡采集** (feifancj) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99517 | feifan,feifanapi,feifancj2,feifan1 | [cj.ffzyapi.com](http://cj.ffzyapi.com/api.php/provide/vod) | - |
+| ✅ | **非凡采集HTTPS** (feifancj2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 99517 | feifan,feifanapi,feifancj,feifan1 | [cj.ffzyapi.com](https://cj.ffzyapi.com/api.php/provide/vod) | - |
+| ✅ | **暴风APP** (baofeng2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 174903 | baofeng | [app.bfzyapi.com](https://app.bfzyapi.com/api.php/provide/vod) | - |
+| ✅ | **新浪HTTPS** (xinlang2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 120577 | xinlang | [api.xinlangapi.com](https://api.xinlangapi.com/xinlangapi.php/provide/vod) | - |
+| ✅ | **1080JSON** (yilingba2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 111529 | - | [api.1080zyku.com](https://api.1080zyku.com/inc/apijson.php) | - |
+| ✅ | **乐子HTTP** (lezi2) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 167876 | lezi,liangzi | [cj.lziapi.com](http://cj.lziapi.com/api.php/provide/vod) | - |
+| ✅ | **U酷资源88** (uku88) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 61898 | youku | [api.ukuapi88.com](https://api.ukuapi88.com/api.php/provide/vod) | - |
+| ✅ | **速博资源** (subo) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 120468 | - | [subocaiji.com](https://subocaiji.com/api.php/provide/vod) | - |
+| ✅ | **魔都动漫** (modudongman) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 93171 | modu,moduzy | [caiji.moduapi.cc](https://caiji.moduapi.cc/api.php/provide/vod) | - |
+| ✅ | **红牛资源3** (hongniu3) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 119952 | hongniu | [www.hongniuzy3.com](https://www.hongniuzy3.com/api.php/provide/vod) | - |
+| ✅ | **乐播资源** (leba) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 342682 | - | [lbapi9.com](https://lbapi9.com/api.php/provide/vod) | - |
+| ✅ | **jkun** (jkun) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 136688 | - | [jkunzyapi.com](https://jkunzyapi.com/api.php/provide/vod) | - |
+| ✅ | **155** (155) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 195545 | - | [155api.com](https://155api.com/api.php/provide/vod) | - |
+| ✅ | **91麻豆** (madou) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 42200 | - | [91md.me](https://91md.me/api.php/provide/vod) | - |
+| ✅ | **森林资源** (senlin) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 267835 | senlin2 | [slapibf.com](https://slapibf.com/api.php/provide/vod) | - |
+| ✅ | **番号资源** (fanhao) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 240697 | - | [fhapi9.com](http://fhapi9.com/api.php/provide/vod) | - |
+| ✅ | **精品资源** (jingpin) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 71278 | - | [www.jingpinx.com](https://www.jingpinx.com/api.php/provide/vod) | - |
+| ✅ | **鲨鱼资源** (shayu) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 294256 | - | [shayuapi.com](https://shayuapi.com/api.php/provide/vod) | - |
+| ✅ | **小鸡资源** (xiaoji) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 86172 | - | [api.xiaojizy.live](https://api.xiaojizy.live/provide/vod) | - |
+| ✅ | **爱奇艺** (iqiyi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 72198 | - | [iqiyizyapi.com](https://iqiyizyapi.com/api.php/provide/vod) | - |
+| ✅ | **猫眼资源** (maoyan) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 34837 | - | [api.maoyanapi.top](https://api.maoyanapi.top/api.php/provide/vod) | - |
+| ✅ | **量子资源** (liangzi) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 167876 | lezi,lezi2 | [cj.lzcaiji.com](https://cj.lzcaiji.com/api.php/provide/vod) | - |
+| ✅ | **360 资源** (360zy) | normal | 1 | 100.0% | `✅✅✅✅✅✅✅` | 76720 | - | [360zyzz.com](https://360zyzz.com/api.php/provide/vod) | - |
+| ✅ | **森林资源** (senlin2) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 267835 | senlin | [beiyong.slapibf.com](https://beiyong.slapibf.com/api.php/provide/vod) | - |
+| ✅ | **辣椒资源** (lajiao) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 235187 | - | [apilj.com](https://apilj.com/api.php/provide/vod) | - |
+| ✅ | **豆豆资源** (doudou) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 58750 | - | [api.douapi.cc](https://api.douapi.cc/api.php/provide/vod) | - |
+| ✅ | **滴滴资源** (didi) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 48070 | - | [api.ddapi.cc](https://api.ddapi.cc/api.php/provide/vod) | - |
+| ✅ | **黑料资源** (heiliao) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 105854 | - | [www.heiliaozyapi.com](https://www.heiliaozyapi.com/api.php/provide/vod) | - |
+| ✅ | **桃花资源** (taohua) | premium | 1 | 100.0% | `✅✅✅✅✅✅✅` | 156588 | - | [thzy1.me](https://thzy1.me/api.php/provide/vod) | - |
+| ✅ | **最大资源** (zuida) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126922 | zuidame | [api.zuidapi.com](https://api.zuidapi.com/api.php/provide/vod) | - |
+| ✅ | **无尽资源** (wujin) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126988 | wujin2,wujincc,wujinnet | [api.wujinapi.com](https://api.wujinapi.com/api.php/provide/vod) | - |
+| ✅ | **海豚资源** (haihua) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 119636 | - | [hhzyapi.com](https://hhzyapi.com/api.php/provide/vod) | - |
+| ✅ | **鲸鱼资源** (jiangyu) | normal | 5 | 90.0% | `✅✅✅✅✅✅✅` | 120510 | - | [jyzyapi.com](https://jyzyapi.com/provide/vod) | - |
+| ✅ | **非凡线路1** (feifan1) | normal | 5 | 90.0% | `✅✅✅❌❌✅✅` | 99517 | feifan,feifanapi,feifancj,feifancj2 | [ffzy1.tv](http://ffzy1.tv/api.php/provide/vod) | - |
+| ✅ | **无尽ME** (wujin2) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126988 | wujin,wujincc,wujinnet | [api.wujinapi.me](https://api.wujinapi.me/api.php/provide/vod) | - |
+| ✅ | **无尽CC** (wujincc) | normal | 5 | 93.3% | `✅✅✅✅✅✅✅` | 126988 | wujin,wujin2,wujinnet | [api.wujinapi.cc](https://api.wujinapi.cc/api.php/provide/vod) | - |
+| ✅ | **无尽NET** (wujinnet) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126988 | wujin,wujin2,wujincc | [api.wujinapi.net](https://api.wujinapi.net/api.php/provide/vod) | - |
+| ✅ | **最大点播** (zuidame) | normal | 5 | 96.7% | `✅✅✅✅✅✅✅` | 126922 | zuida | [zuidazy.me](http://zuidazy.me/api.php/provide/vod) | - |
+| ✅ | **金鹰点播** (jinying) | normal | 5 | 90.0% | `✅✅✅✅✅✅✅` | 120531 | - | [jinyingzy.com](https://jinyingzy.com/api.php/provide/vod) | - |
+| ✅ | **lsb** (lsb) | premium | 5 | 93.3% | `✅✅✅✅❌✅✅` | 230795 | yutu,yutu2 | [apilsbzy1.com](https://apilsbzy1.com/api.php/provide/vod) | - |
+| ✅ | **玉兔** (yutu) | premium | 5 | 93.3% | `✅✅✅✅❌✅✅` | 230795 | lsb,yutu2 | [yutuzy10.com](https://yutuzy10.com/api.php/provide/vod) | - |
+| ✅ | **香奶儿资源站** (gdlsp) | premium | 5 | 96.7% | `✅✅✅✅✅✅✅` | 24881 | - | [www.gdlsp.com](https://www.gdlsp.com/api/json.php) | - |
+| ✅ | **黄AV资源站** (pgxdy) | premium | 5 | 96.7% | `✅✅✅✅✅✅✅` | 24719 | - | [www.pgxdy.com](https://www.pgxdy.com/api/json.php) | - |
+| ✅ | **玉兔资源** (yutu2) | premium | 5 | 93.3% | `✅✅✅✅❌✅✅` | 230795 | lsb,yutu | [apiyutu.com](https://apiyutu.com/api.php/provide/vod) | - |
+| ✅ | **光速资源** (guangsu) | normal | 10 | 86.7% | `✅✅✅✅✅✅✅` | 120546 | guangsu2 | [api.guangsuapi.com](https://api.guangsuapi.com/api.php/provide/vod) | - |
+| ✅ | **虎牙资源** (huya) | normal | 10 | 86.7% | `✅✅✅✅✅✅✅` | 119470 | - | [www.huyaapi.com](https://www.huyaapi.com/api.php/provide/vod) | - |
+| ✅ | **光速HTTP** (guangsu2) | normal | 10 | 86.7% | `✅✅✅✅✅✅✅` | 120546 | guangsu | [api.guangsuapi.com](http://api.guangsuapi.com/api.php/provide/vod) | - |
+| ✅ | **黄色仓库** (hsck) | premium | 10 | 73.3% | `✅❌❌✅❌❌✅` | 72201 | hsck2 | [hsckzy.vip](https://hsckzy.vip/api.php/provide/vod) | - |
+| ✅ | **黄色仓库** (hsck2) | premium | 10 | 86.7% | `✅❌✅✅✅✅✅` | 72201 | hsck | [hsckzy.xyz](https://hsckzy.xyz/api.php/provide/vod) | - |
+| 🚨 | **souavZY** (souav) | premium | 108 | 73.3% | `❌❌❌❌❌❌❌` | - | - | [api.souavzyw.net](https://api.souavzyw.net/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **卧龙资源** (wolong) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [wolongzyw.com](https://wolongzyw.com/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **百度云资源** (baiduyun) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [api.apibdzy.com](https://api.apibdzy.com/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **天涯资源** (tianya) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 78163 | - | [tyyszy.com](https://tyyszy.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **天涯资源** (tianya) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 78190 | - | [tyyszy.com](https://tyyszy.com/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **旺旺资源** (wangwang) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [wwzy.tv](https://wwzy.tv/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **爱蛋资源** (aidan) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [lovedan.net](https://lovedan.net/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **卧龙采集** (wolong2) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [collect.wolongzyw.com](https://collect.wolongzyw.com/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **天涯海角** (tianyazy) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 78163 | - | [tyyszyapi.com](https://tyyszyapi.com/api.php/provide/vod) | 搜索无结果 |
-| 🚨 | **丫丫点播** (yaya) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 124955 | - | [cj.yayazy.net](https://cj.yayazy.net/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **天涯海角** (tianyazy) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 78190 | - | [tyyszyapi.com](https://tyyszyapi.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **丫丫点播** (yaya) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 124986 | - | [cj.yayazy.net](https://cj.yayazy.net/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **卧龙CC** (wolongcc) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [collect.wolongzy.cc](https://collect.wolongzy.cc/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **旺旺API** (wangwangapi) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [api.wwzy.tv](https://api.wwzy.tv/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **樱花资源** (yinghua) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 106382 | - | [m3u8.apiyhzy.com](https://m3u8.apiyhzy.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **樱花资源** (yinghua) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 106427 | - | [m3u8.apiyhzy.com](https://m3u8.apiyhzy.com/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **步步高资源** (bubugao) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 307073 | - | [api.yparse.com](https://api.yparse.com/api/json) | 搜索无结果 |
-| 🚨 | **牛牛点播** (niuniu) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 126888 | - | [api.niuniuzy.me](https://api.niuniuzy.me/api.php/provide/vod) | 搜索无结果 |
-| 🚨 | **索尼资源** (suoni) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 150789 | - | [suoniapi.com](https://suoniapi.com/api.php/provide/vod) | 搜索无结果 |
-| 🚨 | **茅台资源** (maotai) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 154545 | - | [caiji.maotaizy.cc](https://caiji.maotaizy.cc/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **牛牛点播** (niuniu) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 126919 | - | [api.niuniuzy.me](https://api.niuniuzy.me/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **索尼资源** (suoni) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 150843 | - | [suoniapi.com](https://suoniapi.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **茅台资源** (maotai) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 154613 | - | [caiji.maotaizy.cc](https://caiji.maotaizy.cc/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **豆瓣资源** (dbzy) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [dbzy.tv](https://dbzy.tv/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **閃電资源** (shandian) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 126700 | - | [sdzyapi.com](https://sdzyapi.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **閃電资源** (shandian) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 126729 | - | [sdzyapi.com](https://sdzyapi.com/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **飘零资源** (piaoling) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [p2100.net](https://p2100.net/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **索尼-闪电** (suonisd) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 126700 | - | [xsd.sdzyapi.com](https://xsd.sdzyapi.com/api.php/provide/vod) | 搜索无结果 |
-| 🚨 | **CK** (ck) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 7743 | - | [www.ckzy1.com](https://www.ckzy1.com/api.php/provide/vod) | 搜索无结果 |
-| 🚨 | **美少女资源站** (msnii) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 25829 | - | [www.msnii.com](https://www.msnii.com/api/json.php) | 搜索无结果 |
-| 🚨 | **淫水机资源站** (xrbsp) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 24542 | - | [www.xrbsp.com](https://www.xrbsp.com/api/json.php) | 搜索无结果 |
-| 🚨 | **白嫖资源站** (kxgav) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 24536 | - | [www.kxgav.com](https://www.kxgav.com/api/json.php) | 搜索无结果 |
+| 🚨 | **索尼-闪电** (suonisd) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | 126729 | - | [xsd.sdzyapi.com](https://xsd.sdzyapi.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **CK** (ck) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 7752 | - | [www.ckzy1.com](https://www.ckzy1.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **美少女资源站** (msnii) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 25846 | - | [www.msnii.com](https://www.msnii.com/api/json.php) | 搜索无结果 |
+| 🚨 | **淫水机资源站** (xrbsp) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 24559 | - | [www.xrbsp.com](https://www.xrbsp.com/api/json.php) | 搜索无结果 |
+| 🚨 | **白嫖资源站** (kxgav) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 24553 | - | [www.kxgav.com](https://www.kxgav.com/api/json.php) | 搜索无结果 |
 | 🚨 | **百万资源** (baiwan) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [api.bwzyz.com](https://api.bwzyz.com/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **奥斯卡资源** (aosika) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 222187 | - | [aosikazy.com](https://aosikazy.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **奥斯卡资源** (aosika) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 222383 | - | [aosikazy.com](https://aosikazy.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **奶香香** (naixiang) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 186022 | - | [Naixxzy.com](https://Naixxzy.com/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **细胞采集** (xibao) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [www.xxibaozyw.com](https://www.xxibaozyw.com/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **豆瓣资源** (dbzy2) | normal | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [caiji.dbzy5.com](https://caiji.dbzy5.com/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **91-精品** (91jp) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [91jpzyw.com](https://91jpzyw.com/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **AIvin** (alvin) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [lbapiby.com](http://lbapiby.com/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **优优资源** (youyou) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [www.yyzywcj.com](https://www.yyzywcj.com/api.php/provide/vod) | 超时/宕机 |
-| 🚨 | **大奶子** (danaizi) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 147692 | - | [apidanaizi.com](https://apidanaizi.com/api.php/provide/vod) | 搜索无结果 |
+| 🚨 | **大奶子** (danaizi) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 148111 | - | [apidanaizi.com](https://apidanaizi.com/api.php/provide/vod) | 搜索无结果 |
 | 🚨 | **幸资源** (xing) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | - | - | [xzybb2.com](https://xzybb2.com/api.php/provide/vod) | 超时/宕机 |
 | 🚨 | **色猫资源** (semao) | premium | 130 | 0.0% | `❌❌❌❌❌❌❌` | 0 | - | [caiji.semaozy.net](https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod) | 库为空 |
 
@@ -107,11 +107,13 @@
 
 订阅文件 (full.json / lite.json) 中每组只保留最优一条线路, 备用域名见该线路的 `mirrorUrls` 字段。
 - youku / uku88
+- hsck / hsck2
 - modu / moduzy / modudongman
 - feifan / feifanapi / feifancj / feifancj2 / feifan1
 - hongniu / hongniu3
 - guangsu / guangsu2
 - xinlang / xinlang2
+- zuida / zuidame
 - wujin / wujin2 / wujincc / wujinnet
 - lezi / lezi2 / liangzi
 - baofeng / baofeng2
