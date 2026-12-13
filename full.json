@@ -416,18 +416,18 @@
     "name": "香奶儿资源站",
     "baseUrl": "https://www.gdlsp.com/api/json.php",
     "group": "premium",
-    "enabled": true,
-    "priority": 102,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+    "enabled": false,
+    "priority": 103,
+    "_comment": "超时/宕机"
   },
   {
     "id": "pgxdy",
     "name": "黄AV资源站",
     "baseUrl": "https://www.pgxdy.com/api/json.php",
     "group": "premium",
-    "enabled": true,
-    "priority": 102,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+    "enabled": false,
+    "priority": 103,
+    "_comment": "超时/宕机"
   },
   {
     "id": "souav",
@@ -435,7 +435,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 110,
+    "priority": 111,
     "_comment": "超时/宕机"
   },
   {

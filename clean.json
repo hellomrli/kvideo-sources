@@ -410,23 +410,5 @@
     "mirrorUrls": [
       "https://hsckzy.xyz/api.php/provide/vod"
     ]
-  },
-  {
-    "id": "gdlsp",
-    "name": "香奶儿资源站",
-    "baseUrl": "https://www.gdlsp.com/api/json.php",
-    "group": "premium",
-    "enabled": true,
-    "priority": 102,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
-  },
-  {
-    "id": "pgxdy",
-    "name": "黄AV资源站",
-    "baseUrl": "https://www.pgxdy.com/api/json.php",
-    "group": "premium",
-    "enabled": true,
-    "priority": 102,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   }
 ]
