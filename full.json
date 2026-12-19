@@ -20,6 +20,20 @@
     ]
   },
   {
+    "id": "zuida",
+    "name": "最大资源",
+    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1,
+    "mirrors": [
+      "zuidame"
+    ],
+    "mirrorUrls": [
+      "http://zuidazy.me/api.php/provide/vod"
+    ]
+  },
+  {
     "id": "baofeng",
     "name": "暴风资源",
     "baseUrl": "https://bfzyapi.com/api.php/provide/vod",
@@ -324,20 +338,6 @@
     "priority": 1
   },
   {
-    "id": "zuida",
-    "name": "最大资源",
-    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "zuidame"
-    ],
-    "mirrorUrls": [
-      "http://zuidazy.me/api.php/provide/vod"
-    ]
-  },
-  {
     "id": "jiangyu",
     "name": "鲸鱼资源",
     "baseUrl": "https://jyzyapi.com/provide/vod",
@@ -409,7 +409,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机 (近期仍有成功,保留观察)"
   },
   {
@@ -418,7 +418,7 @@
     "baseUrl": "https://www.gdlsp.com/api/json.php",
     "group": "premium",
     "enabled": false,
-    "priority": 108,
+    "priority": 109,
     "_comment": "超时/宕机"
   },
   {
@@ -427,7 +427,7 @@
     "baseUrl": "https://www.pgxdy.com/api/json.php",
     "group": "premium",
     "enabled": false,
-    "priority": 108,
+    "priority": 109,
     "_comment": "超时/宕机"
   },
   {
@@ -436,7 +436,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 116,
+    "priority": 117,
     "_comment": "超时/宕机"
   },
   {
