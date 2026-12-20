@@ -220,26 +220,12 @@
     "priority": 1
   },
   {
-    "id": "jiangyu",
-    "name": "鲸鱼资源",
-    "baseUrl": "https://jyzyapi.com/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5,
-    "mirrors": [
-      "jinying"
-    ],
-    "mirrorUrls": [
-      "https://jinyingzy.com/api.php/provide/vod"
-    ]
-  },
-  {
     "id": "guangsu",
     "name": "光速资源",
     "baseUrl": "https://api.guangsuapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 10,
+    "priority": 5,
     "mirrors": [
       "guangsu2"
     ],
@@ -253,15 +239,20 @@
     "baseUrl": "https://www.huyaapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 10
+    "priority": 5
   },
   {
-    "id": "maoyan",
-    "name": "猫眼资源",
-    "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
+    "id": "jiangyu",
+    "name": "鲸鱼资源",
+    "baseUrl": "https://jyzyapi.com/provide/vod",
     "group": "normal",
     "enabled": true,
-    "priority": 102,
-    "_comment": "超时/宕机 (近期仍有成功,保留观察)"
+    "priority": 5,
+    "mirrors": [
+      "jinying"
+    ],
+    "mirrorUrls": [
+      "https://jinyingzy.com/api.php/provide/vod"
+    ]
   }
 ]
