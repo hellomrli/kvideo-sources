@@ -274,14 +274,6 @@
     "priority": 1
   },
   {
-    "id": "xiaoji",
-    "name": "小鸡资源",
-    "baseUrl": "https://api.xiaojizy.live/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "iqiyi",
     "name": "爱奇艺",
     "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
@@ -402,5 +394,14 @@
     "mirrorUrls": [
       "https://hsckzy.xyz/api.php/provide/vod"
     ]
+  },
+  {
+    "id": "xiaoji",
+    "name": "小鸡资源",
+    "baseUrl": "https://api.xiaojizy.live/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 101,
+    "_comment": "库为空 (近期仍有成功,保留观察)"
   }
 ]
