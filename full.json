@@ -131,12 +131,10 @@
     "enabled": true,
     "priority": 1,
     "mirrors": [
-      "lezi2",
-      "liangzi"
+      "lezi2"
     ],
     "mirrorUrls": [
-      "http://cj.lziapi.com/api.php/provide/vod",
-      "https://cj.lzcaiji.com/api.php/provide/vod"
+      "http://cj.lziapi.com/api.php/provide/vod"
     ]
   },
   {
@@ -262,6 +260,14 @@
     "name": "鲨鱼资源",
     "baseUrl": "https://shayuapi.com/api.php/provide/vod",
     "group": "premium",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "liangzi",
+    "name": "量子资源",
+    "baseUrl": "https://cj.lzcaiji.com/api.php/provide/vod",
+    "group": "normal",
     "enabled": true,
     "priority": 1
   },
@@ -409,7 +415,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 108,
+    "priority": 109,
     "_comment": "超时/宕机"
   },
   {
@@ -418,7 +424,7 @@
     "baseUrl": "https://www.gdlsp.com/api/json.php",
     "group": "premium",
     "enabled": false,
-    "priority": 115,
+    "priority": 116,
     "_comment": "超时/宕机"
   },
   {
@@ -427,7 +433,7 @@
     "baseUrl": "https://www.pgxdy.com/api/json.php",
     "group": "premium",
     "enabled": false,
-    "priority": 115,
+    "priority": 116,
     "_comment": "超时/宕机"
   },
   {
@@ -436,7 +442,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 123,
+    "priority": 124,
     "_comment": "超时/宕机"
   },
   {

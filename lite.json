@@ -131,12 +131,10 @@
     "enabled": true,
     "priority": 1,
     "mirrors": [
-      "lezi2",
-      "liangzi"
+      "lezi2"
     ],
     "mirrorUrls": [
-      "http://cj.lziapi.com/api.php/provide/vod",
-      "https://cj.lzcaiji.com/api.php/provide/vod"
+      "http://cj.lziapi.com/api.php/provide/vod"
     ]
   },
   {
@@ -191,6 +189,14 @@
     "id": "subo",
     "name": "速博资源",
     "baseUrl": "https://subocaiji.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "liangzi",
+    "name": "量子资源",
+    "baseUrl": "https://cj.lzcaiji.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 1
