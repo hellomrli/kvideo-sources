@@ -11821,7 +11821,7 @@
       },
       {
         "api": "https://api.xiaojizy.live/provide/vod",
-        "ok": true
+        "ok": false
       },
       {
         "api": "https://www.xxibaozyw.com/api.php/provide/vod",
