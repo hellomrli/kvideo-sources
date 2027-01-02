@@ -880,5 +880,176 @@
     "enabled": true,
     "priority": 75,
     "origin": "kvc"
+  },
+  {
+    "id": "yinghua2",
+    "name": "樱花资源",
+    "baseUrl": "https://yhzy.cc/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 66,
+    "origin": "community"
+  },
+  {
+    "id": "dazhong",
+    "name": "大众资源",
+    "baseUrl": "https://cdn.dzzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 67,
+    "origin": "community"
+  },
+  {
+    "id": "youzhi",
+    "name": "优质资源",
+    "baseUrl": "https://api.yzzy-api.com/inc/apijson.php",
+    "group": "normal",
+    "enabled": true,
+    "priority": 68,
+    "origin": "community"
+  },
+  {
+    "id": "maoyan2",
+    "name": "猫眼备用",
+    "baseUrl": "https://maoyanzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 69,
+    "origin": "community"
+  },
+  {
+    "id": "subo2",
+    "name": "速博备用",
+    "baseUrl": "https://subocj.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 70,
+    "origin": "community"
+  },
+  {
+    "id": "iqiyi2",
+    "name": "爱奇艺备用",
+    "baseUrl": "https://www.iqiyizyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 71,
+    "origin": "community"
+  },
+  {
+    "id": "feifantv",
+    "name": "非凡直连",
+    "baseUrl": "https://ffzy.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 72,
+    "origin": "community"
+  },
+  {
+    "id": "feifanwg",
+    "name": "非凡无广",
+    "baseUrl": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json",
+    "group": "normal",
+    "enabled": true,
+    "priority": 73,
+    "origin": "community"
+  },
+  {
+    "id": "dadi",
+    "name": "大地资源",
+    "baseUrl": "https://dadiapi.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 76,
+    "origin": "community"
+  },
+  {
+    "id": "xingba",
+    "name": "杏吧资源",
+    "baseUrl": "https://xingba111.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 77,
+    "origin": "community"
+  },
+  {
+    "id": "xingba2",
+    "name": "杏吧备用",
+    "baseUrl": "https://xingba222.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 78,
+    "origin": "community"
+  },
+  {
+    "id": "fanqie",
+    "name": "番茄资源",
+    "baseUrl": "https://fqzy.me/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 79,
+    "origin": "community"
+  },
+  {
+    "id": "jingdong",
+    "name": "精东资源",
+    "baseUrl": "http://chujia.cc/api.php/provide/vod/from/m3u8",
+    "group": "premium",
+    "enabled": true,
+    "priority": 80,
+    "origin": "community"
+  },
+  {
+    "id": "yuenan",
+    "name": "越南资源",
+    "baseUrl": "https://vnzyz.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 81,
+    "origin": "community"
+  },
+  {
+    "id": "ck2",
+    "name": "CK备用",
+    "baseUrl": "https://ckzy.me/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 82,
+    "origin": "community"
+  },
+  {
+    "id": "hsck3",
+    "name": "黄色仓库888",
+    "baseUrl": "https://hsckzy888.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 83,
+    "origin": "community"
+  },
+  {
+    "id": "lajiao2",
+    "name": "辣椒备用",
+    "baseUrl": "http://api.11bat.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 84,
+    "origin": "community"
+  },
+  {
+    "id": "senlin3",
+    "name": "森林备用",
+    "baseUrl": "https://senlinzy2.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 85,
+    "origin": "community"
+  },
+  {
+    "id": "yutu3",
+    "name": "玉兔备用",
+    "baseUrl": "https://yutuzy3.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 86,
+    "origin": "community"
   }
 ]
